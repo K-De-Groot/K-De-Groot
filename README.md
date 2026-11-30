@@ -7,9 +7,9 @@ I'm a second-year Backend Programming student at Gokstad Akademiet, graduating i
 I'm particularly interested in backend development, relational databases, API integrations and building practical software solutions.
 
 ## Technologies & Tools
-**Python**  |  **C#**  |  **.NET**            **ASP.NET Core**          **Blazor**
-**SQL**             **MySQL**           **Docker**          **Git**                   **REST APIs**
-**EF Core**         **CustomTkinter** 
+**Python**   |   **C#**   |   **.NET**   |   **ASP.NET Core**   |   **Blazor**
+**SQL**   |   **MySQL**   |   **Docker**   |   **Git**   |   **REST APIs**
+**EF Core**   |   **CustomTkinter** 
 
 ## Featured Projects
 ### MTG Collection Manager
